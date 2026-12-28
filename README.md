@@ -1,6 +1,6 @@
 # H610 + i5-13400 + GTX 1660 Ti OpenCore EFI (macOS Tahoe)
 
-OpenCore EFI configuration for an **Intel H610** desktop running an **Intel Core i5-13400** and **NVIDIA GeForce GTX 1660 Ti** on **macOS Tahoe (26 / Darwin 25.x)**.
+OpenCore EFI configuration for an **ASUS H610M-C D4** desktop running an **Intel Core i5-13400** and **NVIDIA GeForce GTX 1660 Ti** on **macOS Tahoe (26 / Darwin 25.x)**.
 
 > [!CAUTION]
 > **Personal SMBIOS identifiers have been cleared** from `EFI/OC/config.plist` (`SystemSerialNumber`, `MLB`, `SystemUUID`, and `ROM` are empty). You **must** generate your own unique `MacPro7,1` SMBIOS values (e.g., with GenSMBIOS) before booting or signing in to iCloud / Apple services.
@@ -14,7 +14,7 @@ OpenCore EFI configuration for an **Intel H610** desktop running an **Intel Core
 
 | Component | Details |
 | :--- | :--- |
-| **Chipset / Board** | Intel H610 (replace with your exact motherboard model if forking) |
+| **Chipset / Board** | ASUS H610M-C D4 (Intel H610) |
 | **CPU** | 13th Gen Intel Core i5-13400 (CPUID spoofed to `0x000A0655`, Comet Lake) |
 | **GPU** | NVIDIA GeForce GTX 1660 Ti (Turing) — NullMoth driver boot arguments |
 | **Audio** | Onboard HDA at `PciRoot(0x0)/Pci(0x1f,0x3)` (`layout-id` `77`) via `AppleALC` + `SimpleHDA` |
@@ -25,6 +25,13 @@ OpenCore EFI configuration for an **Intel H610** desktop running an **Intel Core
 | **SMBIOS** | `MacPro7,1` (`ProcessorType: 3841`, `UpdateSMBIOSMode: Custom`) |
 | **Boot Picker** | OpenCanopy (`Acidanthera/GoldenGate`, `Timeout: 5s`, `HideAuxiliary: true`) |
 | **Target macOS** | macOS Tahoe (26 / Darwin 25.x) |
+
+---
+
+## Status
+
+- **Working:** All configured devices with the active kexts (CPU, GPU, onboard audio, Ethernet, USB Wi-Fi, USB Bluetooth, and card reader).
+- **Not Working:** AirDrop (requires native Apple/Broadcom Wi-Fi & AWDL support).
 
 ---
 
