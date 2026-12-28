@@ -1,0 +1,19 @@
+# macOS metadata & AppleDouble files
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+.Trashes
+.Spotlight-V100
+.fseventsd
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# OpenCore boot logs
+opencore-*.txt
+
+# Backups / temporary files
+*.bak
+*.orig
